@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starlight</title>
+    <link rel="stylesheet" href="projcetr.css">
+</head>
+<body>
+     <header class="header">
+    <nav>
+      <div class="logo">STARLIGHT</div>
+      <ul class="nav-links">
+        <li><a href="#supports">الدعم الفني</a></li>
+        <li><a href="#we">من نحن</a></li>
+        <li><a href="#partnrs">وكلائنا</a></li>
+        <li><a href="#padject">المنتجات</a></li>
+        <li><a href="#home">الصفحة الرئيسية</a></li>
+      </ul>
+    </nav>
+
+    <div class="text-box" id="we">
+      <h1>شركة مختصة في بيع وتركيب ألواح الطاقة الشمسية</h1>
+      <p>
+        نحن في شركة ستار لايت نؤمن بأهمية الطاقة المتجددة في بناء مستقبل مستدام. نقدم حلولاً شاملة لتركيب ألواح الطاقة الشمسية
+        للمنازل والشركات، مما يساعد عملائنا على تقليل تكاليف الطاقة والمساهمة في حماية البيئة.
+      </p>
+      <a href="#padject" class="hero-btn">عرض المنتجات</a>
+    </div>
+  </header>
+
+  <h2 class="hfont" id="padject">المنتجات المتوفرة لدينا</h2>
+  <section class="cards">
+    <div class="card">
+      <img src="img1" alt="لوح 300W">
+      <h2>لوح طاقة شمسية بقوة 300</h2>
+      <p>مفيد لتشغيل منازل واستراحات صغيرة</p>
+      <div class="price">1200 د.ل</div>
+      <button class="buy-btn">طلب الشراء</button>
+    </div>
+
+    <div class="card">
+      <img src="gallery/img1.jpg" alt="لوح 500W">
+      <h2>لوح طاقة شمسية بقوة 500</h2>
+      <p>مفيد لتشغيل محلات وشركات صغيرة</p>
+      <div class="price">1800 د.ل</div>
+      <button class="buy-btn">طلب الشراء</button>
+    </div>
+
+    <div class="card">
+      <img src="gallery/img1.jpg" alt="لوح 1000W">
+      <h2>لوح طاقة شمسية بقوة 1000</h2>
+      <p>مفيد لتشغيل شركات كبيرة ومصانع</p>
+      <div class="price">3000 د.ل</div>
+      <button class="buy-btn">طلب الشراء</button>
+    </div>
+  </section>
+  <div class="contact-section" id="supports">
+    <h3>تواصل معنا عبر الدعم الفني </h3>
+    <p>Abdulmoen04@gmail.com</p>
+    <p>mohammed@gmail.com</p>
+    <p>Starlight@embale.com</p>
+  </div>
+  
+  <div id="purchase-modal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" aria-label="إغلاق">×</button>
+      <h3 id="modal-title">طلب شراء</h3>
+      <p>الرجاء إدخال اسمك وموقعك للتواصل:</p>
+      <form id="purchase-form">
+        <label>الاسم<br><input type="text" name="name" id="buyer-name" required></label>
+        <label>الموقع<br><input type="text" name="location" id="buyer-location" required></label>
+        <div class="modal-actions">
+          <button type="submit" class="modal-submit">إرسال</button>
+          <button type="button" class="modal-cancel">إلغاء</button>
+        </div>
+      </form>
+    </div>
+  </div>
+<script src="maini.js"></script>
+</body></html>
